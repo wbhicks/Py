@@ -2,6 +2,26 @@
 
 MANUAL.ORG
 
+---
+
+Copyright And License Notice:
+
+Copyright © 2026 William Hicks. This work is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (also known by its abbreviation "CC BY-NC-SA 4.0 License"), available at
+
+http://creativecommons.org/licenses/by-nc-sa/4.0/
+
+All of the original content by William Hicks in this work is licensed under the above grant. Rights held by others may impact your ability to reuse the portions of this work not covered under the above grant. In particular, quotations of third-party content, because they are not original content by William Hicks, are therefore not covered under the above grant.
+
+You may have other rights to reuse this work. For example, as the Creative Commons organization says, "CC licenses do not reduce, limit, or restrict any rights under exceptions and limitations to copyright, such as fair use or fair dealing. If your use of CC-licensed material would otherwise be allowed because of an applicable exception or limitation, you do not need to rely on the CC license or comply with its terms and conditions." Source:
+
+https://creativecommons.org/faq/
+
+Information about your rights to Wikipedia content reprinted in this work is available at
+
+https://en.wikipedia.org/wiki/Wikipedia:Copyrights
+
+---
+
 * How to build something like the technical context of this site
 
 ** Dialogue 1: Agatha and Bob sketch their goals
