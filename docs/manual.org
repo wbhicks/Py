@@ -1,0 +1,186 @@
+;; -*- eval: (visual-line-mode 1); -*-
+
+MANUAL.ORG
+
+* How to build something like the technical context of this site
+
+** Dialogue 1: Agatha and Bob sketch their goals
+
+AGATHA: "This manual walks you through a checklist of steps to publish your writing online, while minimizing entanglement with companies. Along the way, by necessity, it examines the threats posed to your authorship and online identity by unlawful profiteers, and how we all can respond. The goal is step-by-step instructions for non-technical self-publishers who want to share their writing freely while protecting their rights and those of their readers."
+
+BOB: "Agreed, but -- or rather, and -- we'll need to acknowledge the many diverging paths along the way. This will inevitably become a toolbox, not a checklist."
+
+AGATHA: 'OK, how about a widely-branching tree of decisions and steps for the user to follow? And by the way, let's trim our quotation marks by, say, half ... like this.'
+
+BOB: 'Agreed and agreed. I'm just mindful that a lot, maybe most, of our checklist items for self-publishers can be safely ignored by most users. That is, you and I are going to be ruminating on a lot of rare edge cases.'
+
+Agatha: 'Fair enough. But consider the old adage, "What gets checked gets done." It's a special case of "What gets measured gets managed." Both are good advice.'
+
+Bob: 'Ahh, how pleasant that no one is shouting out our names anymore. But to your point: I think you got that latter adage backward. The rest of the original quotation it comes from reverses the meaning, almost: "What gets measured gets managed -- even when it's pointless to measure and manage it, and even if it harms the purpose of the organisation to do so." It's by a Cornell academic named V.F. Ridgway, who wrote it in 1956."
+
+Agatha: 'Had I gotten it backward, wouldn't the original have been "What gets managed gets measured"?'
+
+Bob: 'Well, I suppose you're right, but I also think that proves my point. "What gets managed gets measured" is a sharp, cynical way of emphasizing Ridgway's insight: while it might be common for someone to think, "I need to manage such-and-such a process, so first I'd better find a way to generate statistics (and other numbers) about it", it's equally common for administrators who find themselves in charge of something to gradually adopt more and more ways to quantify it, fruitlessly. I'd advise our hoped-for audience of self-publishers not to go down the measurement path, especially as each is, luckily, bossless. Measuring your own efforts isn't worth it.'
+
+Agatha: 'The only self-measurement I'm recommending is a checkbox next to each task. By the way, I don't consider bosslessness to be a lucky state: lacking a boss puts a writer, especially, at risk of meandering and dilly-dallying. And, no, before you ask: money (or perhaps I should capitalize it ... Money) is too menacingly silent to qualify as a boss. A boss must badger, hector, and pester. Like the Three Stooges, if they were all Moes.'
+
+Bob: 'Well, luckily, I'm too shilly-shallying to be anyone's boss. But about Money and its sway over writers: do you agree with Samuel Johnson's remark that "No man but a blockhead ever wrote, except for money"?'
+
+Agatha: 'No! Who could? I agree with Boswell's rejection of it: "Numerous instances to refute this will occur to all who are versed in the history of literature." Now, had Johnson reached farther down the list of eight fallible motives that St. Thomas Aquinas identifies in his Summa Theologiae (First Part of the Second Part, Question 2 - "Of Those Things in Which Man's Happiness Consists"), and added honor and fame alongside money, well then ...'
+
+Bob: 'Yes, I suppose some combination of money, honor, and/or fame would account for the motives of most authors. But wait, so the outline of the Summa Theologiae really has labels like "First Part of the Second Part"?'
+
+Agatha: 'Only the Second Part is subdivided like that. The others, which are the First and Third, aren't. And the Second Part has only two subparts -- oops, I meant Parts -- so the overall effect is akin to "I., II.A., II.B., III.", which isn't so bad. Or, for a programmer, I suppose, it's like "1., 2.1., 2.2., 3.".'
+
+Bob: 'Not "0., 1.0., 1.1., 2."? Just kidding. And we should note that those are pronounced "dot", not "point". (Not that anyone can hear us.) But back to the topic of medieval nomenclature: surely commentators of the Summa Theologiae have arrived at an agreed-upon abbreviation for "First Part of the Second Part"? They've had about 750 years.'
+
+Agatha: Yes, "Pt. I-II" or "1a2æ". Both of these formats match the order of the words in English, and in the original Latin (where it's "Prima Secundae"). As a general rule -- and here I'm excluding the Summa Theologiae and the like -- we moderns notate the decomposition of books in the opposite direction: the number of the highest-level division comes first, followed by the number of the division at the next level down, and so forth. E.g. Volume Seven, Book Four, Chapter Eight typically becomes something like 7.4.8. or VII.IV.8. or VII.4.h.
+
+Bob: Now you've dropped our slimmed-down quotation marks. You seem to be dropping, trimming, and generally de-energizing this dialogue's format wherever you can. Is this your idea of minimalism?
+
+Agatha: Yes, kind of. Something about bringing the semantics to the foreground by dropping some unnecessarily elaborate syntax. Or, equivalently, using what programmers call "syntactic sugar" to de-clutter the page. Just as we can use a programming language's syntactic sugar to write "c++;" instead of its longer equivalent, "c = c + 1;", so too can we agree that this:
+
+Bob: What?
+
+Agatha: May be restored to this elaborate equivalent:
+
+BOB: "What?"
+
+Agatha: I see you've got it. Sweet!
+
+Bob: No! I meant ... oh alright then, but if you introduce these simplifications to our dialogue in too fast a progression then you'll lose our readers. Or you'll lose me at least. I'm already predisposed to wander off.
+
+Agatha: I think the greater risk is posed by applying simplifications too widely, rather than by adopting them in too rapid a succession. For example, notice that I'm not trying to shorten our sentences themselves. It's as if I'm trimming only the crust, not the ... umm ... the non-crust part of a slice of bread. What we actually say should be spelled out luxuriously.
+
+Bob: o g, i c u r 2 b n n-m-e of these abbrevs. OK ... but y, a?
+
+Agatha: Because most of what we self-published writers want to do is, at a deep level, to glorify the written word. Even when we're writing a manual or handbook, we don't want to economize much. Instead, the typical work becomes a peacock's tail, driven by the communicative equivalent of Ronald Fisher's model of runaway selection. (Unnatural, in our case, which is fine.) The formatting that surrounds our words, by contrast, is merely an engineer's scaffolding.
+
+Bob: I disagree, the formatting around each line of our dialogue is as much a tribute to writing as the words we "speak".
+
+A: But formatting is invariant, and so it soon becomes a tedious deadweight. Even a participant's name, when repeated ad nauseam. Better to trim it! Our words, by contrast, are novel and surprising, so we're right to luxuriate in words, and to let them flourish and linger, whether yours or mine.
+
+B: I see what you did there. Alright then, let's instead make the formatting florid, varied, and unpredictable, so that it can mirror the excellence of the natural languages it frames.
+
+A: I could see us achieving that, if we're willing to write to write out our words by hand and then publish the handwritten pages ... especially with some doodles in the margins, like medieval manuscripts!
+
+B: So slow! Let's instead use the tools of the digital publishing process to fancify the formatting.
+
+A: Ugh, that way lies HTML. You'll end up with blinking words and typefaces with shadows. Hideous. And as a general rule, no digital tool achieves the delight and variety of whatever fully human process it seeks to automate.
+
+B: Then why are we typing all this with a keyboard?
+
+A: As for me, I'm sacrificing the variability of handwritten letters in exchange for typing many more words an hour. I think that tradeoff's a no-brainer given that I consider myself an author, not a calligrapher. You too, I'm sure. And that's consistent with my argument that, in cases where a tool's output never changes, we should trim it where reasonable in order to let the underlying human creativity rise to the surface. For example, that's a big reason why the letters and numerals of this typeface are so much plainer than their medieval, "blackletter" equivalents: when the printing press succeeded the illuminated manuscript, an ornate capital letter G no longer conveyed the human effort behind it, and so it no longer impressed readers, and so simpler typefaces eventually drove out the "Gothic"-looking ones ... or at least drove them to the, ahem, margins.
+
+B: So it sounds as though, by reducing the prominence of this dialogue's format (dropping the outermost quotation marks, removing the all-caps shouting of our names, and finally reducing our names to initials), you've achieved something like the effect of a plainer typeface, but at a longer scale. Instead of the simplifying effect playing out on the scale of each letter or numeral, your change shows up at the scale of each line of dialogue.
+
+A: Exactly.
+
+B: But why, again? Just to minimize anything that might distract from the dialogue itself? That seems arbitrary of you. Even the greatest paintings have frames -- and the old paintings tend to have quite fancy frames.
+
+A: I think that if a painting's frame has enough internal variability, or playfulness, to rise above mechanical regularity, then that frame is a good one. And an equally good alternative is a frame that strives for plainness. What's deservedly unpopular is the kind of frame that seems complex from a distance, but which a close eye reveals to be merely decorated with a simple pattern that repeats excessively. And I think this is because, in any medium, too much unchanging repetition of a pattern becomes ugly when juxtaposed with the unpredictable output of the arts.
+
+B: It seems we agree on an analogy in which, one, the words of our dialogue are like a painting, meaning the canvas and the paint on it. And, two, the format in which the dialogue is presented (such as the speaker's name at the start of each line, then a colon and space, then possibly an opening quotation mark, etc. etc.) is like that painting's frame. Let's say we also agree on your ranking of three kinds of frames: you say that the austere, plain frame is tied for first place with the frame that shows a delightful degree of creative invention. The worst of the three is the frame with merely superficial complexity. And you're saying that this is true only when a painting is placed in the frame?
+
+A: Yes, because -- to take an example from interior decorating -- a big, plain-painted wall often benefits greatly from a geometrically-patterned edging strip, or border, that's applied along its top edge like wallpaper. It might be only a few inches wide and yet run the length of a long wall, so consequently its tiny pattern repeats more times than you or I would care to count. And the pattern is often simplistic and monotonous. But it's a pleasant effect, and I think that's because the wall itself, which is solid-colored in every case I've seen, offers no competition. By contrast, imagine how bad it would look if you applied the same border along the top (or bottom) of a big, wall-sized mural. A long strip with a rigid pattern that repeats fifty or five hundred times will look embarrassingly inadequate when placed alongside a picture.
+
+B: Let me bring the analogy back to text documents. An empty spreadsheet, with all of its boxes, and with its column letters and row numbers running along the edges, looks good enough. But filling the cells with paragraphs makes for a cluttered and hard-to-read document. There are too many distracting indicators of exactly where you're looking, which column and row and so forth, and not enough white space. The words themselves need more room to breathe.
+
+A: That's a good, if extreme, example of the deadening effect of too much formatting upon text. Well, upon dialogues and stories and essays etc.
+
+B: Unfortunately I once tried to do that. And I've regrettably concluded that mind maps and concept maps suffer from the same effect.
+
+A: That's odd, because with all its white space and freely-positioned text, a mind map would be far removed from a spreadsheet when it comes to displaying text, I'd think.
+
+B: I think it's just that spreadsheets and mind maps both make you navigate in X-Y coordinates, which is a bit disorienting. Positioning and labelling the parts of a document along a single dimension (top to bottom, for example) ought to be enough.
+
+A: But a map -- I mean a traditional map of some geographic area, even if online -- seems easy enough to navigate, even though it's also a matter of X-Y coordinates.
+
+B: I'd be thrilled if I could learn how to (meaningfully) connect sentences to one another in a more-than-linear way. Right now each sentence has only a predecessor and a successor. The Trevi Fountain, by contrast, has something next to it no matter which direction you go.
+
+---
+
+A: It's a question of the relation between predictability and repetition. A twentieth-century painting, compared to its eighteenth-century counterpart, is likely to have a frame that is simpler and with less repetition of internal patterns.
+
+B: By patterns, do you mean, e.g., that a rococo painting frame might have little cherubs with individualized expressions at irregular intervals, while the frame for a comparably prominent painting made 200 years later might have "just" monotonous grooves, all of a single, mechanically precise, width and spacing?
+
+A: Yes, and more likely, the surface of the latter frame would show even less pattern than that. It might just have a uniform curve along the length of each of its four sides. I'm guessing this is a logical, but indirect, consequence of the fact that cherubs and sinuous vines were "out" (and expensive): the frame-applicable patterns that were "in" (and, perhaps coincidentally, cheap) had much more regularity of structure; and when frame-makers sketched out a frame with such a pattern, it was apparent that the frame would benefit little from such uniform decoration. So a trend toward simplicity of internal pattern drives a trend toward abandonment of internal pattern, when organic complexity is nearby to offer contrast. And in painting frames, such complexity is almost always nearby, right on the canvas. (I say "almost" because some pure monochrome canvases are no doubt out there somewhere.)
+
+B: And eighteenth-century artists didn't run into this problem?
+
+A: Right, because the frames available to them had patterns with enough complexity that the repetition count was necessarily much lower. Just how many cherubs or scallops or lilies can you hand-carve into one side of a wooden frame?
+
+B: But twentieth-century frame-makers could also have embellished their frames with hand-carved, and therefore large-scale, organic patterns. These need not have looked "old-fashioned", of course; they could have conformed to the styles of the era. By your thinking, these would have been harmonious with the same canvases that we today, looking back on the real-world history of art, associate with plain frames.
+
+A: Some frame-makers did; and you're right to point out that nothing, in any era, prevents a creator from abandoning the cheap and mechanical approach.
+
+---
+
+little yellow rubber ducky
+
+---
+
+Ridgway, V.F. (1956) 'Dysfunctional consequences of performance measurements', Administrative Science Quarterly, 1(2), pp. 240-247.
+
+"Graduate School of Business and Public Administration, Cornell University"
+
+,  profit-seeking
+
+** In media res: Suppose your Git environments are up and running
+
+This line is written in the GUI
+
+This line is written from the MacOS terminal. The cursor is always a bar, never a rectangle.
+#+begin_verse
+#+end_verse
+Now I am dictating using speech to text with macOS, simply by using the microphone symbol that appears on the F5 key. This is being dictated within a macOS terminal tab, and because I am running E-Mac client I am actually pasting this directly into the buffer, and as a matter of fact, if I switched to look at the gooey that space Max itself offers, then I see this text right there.
+
+#+begin_quote
+Naturally, there are certain limitations: for example I must reenable by re-tapping the microphone key, that is the F5 key, every time I return to this terminal app from a switch over to the gooey app itself
+
+I'm now going to attempt to dictate a few bullet points.
+#+end_quote
+
+I think that the first starting point is, what do I want?
+
+Thank you, by saying that word, let us say novel stripe, twice, I get the appropriate paragraph breaks.
+
+I'm starting here by using one of my preexisting Git repositories, named "Py", hosted on a commercial cloud provider (in this case GitHub.com). I'll skip over everything that goes into the Git configuration process, but I'll document how I publish this and other natural-language content from my laptop using Git.
+
+** Public vs. private repositories
+
+This repo, Py, happens to be public. Choosing a private repo would simplify a few planning decisions early on; but using a public repo will give me a small, cumulative, psychological benefit: my awareness that anyone will be able to read my words as soon as I use "git push" makes the remainder of the publishing process less fraught. Like most self-published technical writers, my cycle includes a "pure" writing stage followed by a more fiddly/mechanical stage in which I run scripts and fix whatever issues of formatting, styling, linking etc. have arisen. The "git push" command typically marks the transition between these two stages. I prefer a public repo partly because it makes that transition the moment when I can (theoretically) no longer "repudiate my words", so to speak; the choice of a private repo would postpone that moment to sometime in the second stage.
+
+There are of course benefits to private repos, but I find them less important for documentation than for source code.
+
+By contrast, if you're using a private repo (and you follow the typical publishing process), then no one can read your words until you've both (1) pushed them to your Git provider in the cloud and (2) published them somewhere, probably by running a script. I find this to be a bit discouraging, myself.
+
+In short, when using a public repo, to push is to publish.
+
+This is an example of what I call "publishing in the small", by analogy with the well-known idea of "programming in the small".
+
+
+
+
+once a snippet is uploaded (via Git's push command) from my laptop (the "local working copy") to the cloud (the "origin"). Locally, I clone the repo:
+
+$ cd ~/dev/git
+$ git clone https://github.com/wbhicks/Py.git
+$ cd Py
+
+The next task is to do what (little) I can to protect the content I'm about to publish. This means protecting it from unlawful profiteers: commercial ventures that would scrape it online, in order to (a) reprint it alongside ads or (b) feed it to their LLM. Both are cases of theft, and the former -- given the predictable lack of attribution -- is plagiarism too. (At the moment, these are rampant social harms.)
+
+As a mechanical matter, I could hide my content behind a login, or password-protect it, or use an obscure protocol, or simply keep it offline. But such defenses would either fail or else obstruct legitimate readers from easily finding and sharing my content. (Maybe both.) Instead, the best solution (it's not much) is a copyright notice. And as we'll see in a bit, I can go further than a simple copyright notice, by leveraging copyright law to support a truly free license that will protect my readers' rights as well as my own.
+
+There is a stumbling block: the repo already includes a license file, neatly named LICENSE, in its top directory. Reading this file reveals that the license is the "GNU General Public License" (version 3), which governs source code (here meaning software or computer programs). Rather than rely upon the GNU GPL v3 to protect the non-software content that I plan to publish, it would be better to post a different license, one governing natural-language content, in addition to the GPL. (Spoiler: I'm choosing the "CC BY‑NC‑SA" license, to be discussed below.)
+
+The legal advice that's out there recommends that the two licenses not be placed side-by-side. Instead, there should be a clear division between the parts of the repository governed by the GPL and the parts to be governed by our yet-to-be-chosen second license. (Oops, I forgot that I already mentioned it by name.) Therefore I won't upload the second license to the top dir of the repo; instead, I create a subdirectory:
+
+4775 wh ~/dev/git/Py master $ mkdir docs
+
+I will upload a copy of the license I choose into this new directory, docs. I will also be careful to keep my natural-language content in or under this dir. Fortunately, the repo doesn't yet have any documentation in it, except for a trivially brief file named README, which will stay where it is in the top dir (as README files usually do).
+
+There is a related decision to make: Do I leave the GPL license file (LICENSE) where it is (in the top dir), or do I create a sibling dir of docs, named src, and demote LICENSE into src? Typically there would be risks (though the legal risks -- as opposed to those arising from a demotion of the source code -- are theoretical only, perhaps?) in either approach. (TODO: detail them here.) But, luckily, this simple little repo presents a special case, because I can move the existing source code along with the license and it won't cause side effects. (In particular, I'd normally be wary of breaking external "build scripts", e.g. mine or other people's.)
+
+Given the above, I create src as a sibling of docs, then demote both LICENSE and the eixsting source code into it:
+
