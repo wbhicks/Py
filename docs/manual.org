@@ -84,7 +84,7 @@ B: I see what you did there. Alright then, let's instead make the formatting flo
 
 A: I could see us achieving that, if we're willing to write to write out our words by hand and then publish the handwritten pages ... especially with some doodles in the margins, like medieval manuscripts!
 
-B: So slow! Let's instead use the tools of the digital publishing process to fancify the formatting.
+B: Too slow! Let's instead use the tools of the digital publishing process to fancify the formatting.
 
 A: Ugh, that way lies HTML. You'll end up with blinking words and typefaces with shadows. Hideous. And as a general rule, no digital tool achieves the delight and variety of whatever fully human process it seeks to automate.
 
@@ -98,41 +98,40 @@ A: Exactly.
 
 B: But why, again? Just to minimize anything that might distract from the dialogue itself? That seems arbitrary of you. Even the greatest paintings have frames -- and the old paintings tend to have quite fancy frames.
 
-A: I think that if a painting's frame has enough internal variability, or playfulness, to rise above mechanical regularity, then that frame is a good one. And an equally good alternative is a frame that strives for plainness. What's deservedly unpopular is the kind of frame that seems complex from a distance, but which a close eye reveals to be merely decorated with a simple pattern that repeats excessively. And I think this is because, in any medium, too much unchanging repetition of a pattern becomes ugly when juxtaposed with the unpredictable output of the arts.
+A: I think that if a painting's frame has enough internal variability, or playfulness, to rise above mechanical regularity, then that frame is a good one. And an equally good alternative is a frame that strives for plainness. What's deservedly unpopular is the kind of frame that seems complex from a distance, but which a close eye reveals to be merely decorated with a simple pattern that repeats excessively. And I think this is because, in any medium, too much unchanging repetition of a pattern becomes ugly when juxtaposed with a work of art (including literature), which by its nature is unpredictable and incompressible.
+
+B: Let's compare two periods in the history of painting. Eighteenth-century rococo painting frames often had lilies, or sinuous vines, or cherubs with individualized expressions at irregular intervals. An insistence upon symmetry constrained the irregular spacing; but within, say, the upper half of the left side of the frame, the maker was at liberty to play. And these gilded wooden carvings were art in their own right.
+
+A: True.
+
+B: Two hundred years later, because frames no longer included representational imagery (why that happened is a question for another day), the choice was between an extremely plain frame and a frame with some mechanically regular pattern, e.g. an array of countless little squares, or a zig-zag like the one on Charlie Brown's shirt. And your point is that, because the painters and frame-makers had good taste, they usually chose plain frames.
+
+A: Yes, and with such confidence that a frame's only feature might be the curve of its surface, unchanging along the length of each of its four sides.
+
+B: But twentieth-century frame-makers could instead have embellished their frames with large-scale, hand-carved, "playful" patterns. These need not have looked "old-fashioned", of course; they could have conformed to the styles of the era. By your thinking, these would have been harmonious with the same canvases that we today, looking back on the real-world history of art, associate with plain frames.
+
+A: Some frame-makers did; and you're right to point out that nothing, in any era, prevents a creator from abandoning the cheap and mechanical approach.
 
 B: It seems we agree on an analogy in which, one, the words of our dialogue are like a painting, meaning the canvas and the paint on it. And, two, the format in which the dialogue is presented (such as the speaker's name at the start of each line, then a colon and space, then possibly an opening quotation mark, etc. etc.) is like that painting's frame. Let's say we also agree on your ranking of three kinds of frames: you say that the austere, plain frame is tied for first place with the frame that shows a delightful degree of creative invention. The worst of the three is the frame with merely superficial complexity. And you're saying that this is true only when a painting is placed in the frame?
 
-A: Yes, because -- to take an example from interior decorating -- a big, plain-painted wall often benefits greatly from a geometrically-patterned edging strip, or border, that's applied along its top edge like wallpaper. It might be only a few inches wide and yet run the length of a long wall, so consequently its tiny pattern repeats more times than you or I would care to count. And the pattern is often simplistic and monotonous. But it's a pleasant effect, and I think that's because the wall itself, which is solid-colored in every case I've seen, offers no competition. By contrast, imagine how bad it would look if you applied the same border along the top (or bottom) of a big, wall-sized mural. A long strip with a rigid pattern that repeats fifty or five hundred times will look embarrassingly inadequate when placed alongside a picture.
+A: Yes, because -- to take an example from interior decorating -- a big, plain-painted wall often benefits greatly from a geometrically-patterned edging strip, or border, that's applied along its top edge like wallpaper. It might be only a few inches wide and yet run the length of a long wall, so consequently its tiny pattern repeats more times than you or I would care to count. And the pattern is often simplistic and monotonous. But it's a pleasant effect, and I think that's because the wall itself, which is solid-colored in every case I've seen, offers no competition. By contrast, imagine how bad it would look if you applied the same border along the top (or bottom) of a big, wall-sized mural. A long strip with a rigid pattern that repeats fifty or five hundred times will look embarrassingly inadequate when placed alongside a picture, because a picture is art.
 
 B: Let me bring the analogy back to text documents. An empty spreadsheet, with all of its boxes, and with its column letters and row numbers running along the edges, looks good enough. But filling the cells with paragraphs makes for a cluttered and hard-to-read document. There are too many distracting indicators of exactly where you're looking, which column and row and so forth, and not enough white space. The words themselves need more room to breathe.
 
-A: That's a good, if extreme, example of the deadening effect of too much formatting upon text. Well, upon dialogues and stories and essays etc.
+A: That's a good, if extreme, example of the deadening effect of too much formatting upon text. Well, at least upon dialogues and stories and essays etc.. More technical text, such as an alphabetized list of words, might be fine in that setting.
 
-B: Unfortunately I once tried to do that. And I've regrettably concluded that mind maps and concept maps suffer from the same effect.
+B: I once tried to use a spreadsheet, in both dimensions, to hold a long and branching discussion like this one here. The result was, to borrow a word, opaque. I've regrettably concluded that mind maps and concept maps suffer from the same effect.
 
-A: That's odd, because with all its white space and freely-positioned text, a mind map would be far removed from a spreadsheet when it comes to displaying text, I'd think.
+A: Hmm, with all its white space and freely-positioned text, a mind map would be far removed from a spreadsheet when it comes to displaying text, I'd think.
 
 B: I think it's just that spreadsheets and mind maps both make you navigate in X-Y coordinates, which is a bit disorienting. Positioning and labelling the parts of a document along a single dimension (top to bottom, for example) ought to be enough.
 
 A: But a map -- I mean a traditional map of some geographic area, even if online -- seems easy enough to navigate, even though it's also a matter of X-Y coordinates.
 
-B: I'd be thrilled if I could learn how to (meaningfully) connect sentences to one another in a more-than-linear way. Right now each sentence has only a predecessor and a successor. The Trevi Fountain, by contrast, has something next to it no matter which direction you go.
+B: I'd be thrilled if I could learn how to (meaningfully) connect sentences to one another in a more-than-linear way. Right now each sentence has only a predecessor and a successor. The Trevi Fountain in Rome, by contrast, has something next to it no matter which direction you look. And do does every other place in the real world.
 
 ---
 
-A: It's a question of the relation between predictability and repetition. A twentieth-century painting, compared to its eighteenth-century counterpart, is likely to have a frame that is simpler and with less repetition of internal patterns.
-
-B: By patterns, do you mean, e.g., that a rococo painting frame might have little cherubs with individualized expressions at irregular intervals, while the frame for a comparably prominent painting made 200 years later might have "just" monotonous grooves, all of a single, mechanically precise, width and spacing?
-
-A: Yes, and more likely, the surface of the latter frame would show even less pattern than that. It might just have a uniform curve along the length of each of its four sides. I'm guessing this is a logical, but indirect, consequence of the fact that cherubs and sinuous vines were "out" (and expensive): the frame-applicable patterns that were "in" (and, perhaps coincidentally, cheap) had much more regularity of structure; and when frame-makers sketched out a frame with such a pattern, it was apparent that the frame would benefit little from such uniform decoration. So a trend toward simplicity of internal pattern drives a trend toward abandonment of internal pattern, when organic complexity is nearby to offer contrast. And in painting frames, such complexity is almost always nearby, right on the canvas. (I say "almost" because some pure monochrome canvases are no doubt out there somewhere.)
-
-B: And eighteenth-century artists didn't run into this problem?
-
-A: Right, because the frames available to them had patterns with enough complexity that the repetition count was necessarily much lower. Just how many cherubs or scallops or lilies can you hand-carve into one side of a wooden frame?
-
-B: But twentieth-century frame-makers could also have embellished their frames with hand-carved, and therefore large-scale, organic patterns. These need not have looked "old-fashioned", of course; they could have conformed to the styles of the era. By your thinking, these would have been harmonious with the same canvases that we today, looking back on the real-world history of art, associate with plain frames.
-
-A: Some frame-makers did; and you're right to point out that nothing, in any era, prevents a creator from abandoning the cheap and mechanical approach.
 
 ---
 
