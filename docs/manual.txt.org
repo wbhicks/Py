@@ -1,10 +1,10 @@
 ;; -*- eval: (visual-line-mode 1); -*-
 
-MANUAL.ORG
+MANUAL.TXT.ORG ⟦3⟧
 
----
+A leisurely, opinionated handbook of online safety and security for non-technical, non-commercial self-publishers; Or, reasoned ways to obstruct both small-time fraudsters and the giant profiteers who want to evict us from our own creative property. ⟦4⟧
 
-Copyright And License Notice:
+* Copyright And License Notice
 
 Copyright © 2026 William Hicks. This work is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (also known by its abbreviation "CC BY-NC-SA 4.0 License"), available at
 
@@ -20,7 +20,44 @@ Information about your rights to Wikipedia content reprinted in this work is ava
 
 https://en.wikipedia.org/wiki/Wikipedia:Copyrights
 
----
+END OF Copyright And License Notice
+
+
+* Preface
+
+** Who is this handbook for?
+
+First, if you prefer a straightforward how-to, you may want to read only the parts of this manual that look like decision trees of checkbox tasks (which is what they usually are), or just pick a more to-the-point guide elsewhere on the web. Second, if you already know quite a bit about online risks (especially to your identity and accounts) and aren't particularly interested in topics like ethics, collective action problems (social dilemmas), and a creative commons, then little here will be of interest.
+
+In a sense, this manual requires no technical expertise beyond a familiarity with the command line, i.e. with typing commands at a shell prompt on a computer and making sense of the output. However, like other documents that are peppered with shell commands, there is (unfortunately?) an implication that readers are curious about computers and happy to acquire certain arcane skills.
+
+More helpful than technical enthusiasm, here, is general intellectual curiosity. In domains like this, "Why?" is the best (and usually most useful) question; accordingly this manual aims to be guided, and to guide, by well-reasoned and wide-ranging inquiry across technology, economics, ethics and public policy.
+
+Not being pressed for time is perhaps most helpful of all.
+
+Finally, commercial publishing and making money are beyond the scope of this handbook.
+
+** Given that intended audience, what values determine the handbook's structure?
+
+*** "Self-awareness" and in(tro)spection of structure throughout
+
+Like other CC-licensed material, this document is published in hopes that others will build on it, or recycle its parts. This is easier when a document "reveals its tricks" and brings its structure to the surface. One way to do this is to use the text itself (here meaning its natural-language storytelling rather than, e.g., its formatting or layout) to draw attention to its structure. For example, a character can comment on some particular choice of indentation, or on the author's reasoning behind that choice.
+
+A document of course can't be aware, or self-aware, but "faking it" invites readers to critique the author's techniques. Inspection is encouraged when it pretends to be introspection. A delightful exemplar, albeit in a different medium, is the (physical) architecture of the Centre Pompidou in Paris, because its (mechanical) workings are on conspicuous display.
+
+*** Encouraging a leisurely approach throughout
+
+This manual is about non-commercial publishing, so here time is not money. "Focus" strikes me as the wrong metaphor for this kind of writing. I hope that everything is clear, in the end, but I don't mind if clarity is slow in coming. A very different thing is using more words than necessary: I've tried to prune my wordiness aggressively while indulging in meandering discussions.
+
+*** Entertainment at the right loudness
+
+*** An updatable structure
+
+*** A trackable record of changes
+
+** So what's the current structure?
+
+** How to trace changes in the text
 
 * How to build something like the technical context of this site
 
@@ -203,3 +240,20 @@ There is a related decision to make: Do I leave the GPL license file (LICENSE) w
 
 Given the above, I create src as a sibling of docs, then demote both LICENSE and the eixsting source code into it:
 
+** XYZXYZ
+
+* Endnotes
+
+⟦3⟧ The name of this file is all lowercase: manual.txt.org, because that's the title I've given to this document. But to display the title at the top of this document, all-caps seems better, to make it clear that you're looking at the title. As an alternative I could have written something like "TITLE: manual.txt.org", but then I'd have been tempted to pile on more key-value pairs and the result would be ugly:
+
+TITLE: manual.txt.org
+AUTHOR: William Hicks
+LAST MODIFIED: 2026-11-29
+LICENSE ABBREVIATION: CC BY-NC-SA 4.0
+LANGUAGE (ISO 639-1): en
+REGION (ISO 3166-1): US
+CHARACTER COUNT: more now
+
+Admittedly a lowercase title is confusing, but so is such a short title in any case. I'd better add a long, explanatory subtitle.
+
+⟦4⟧ Like this.
