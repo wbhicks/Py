@@ -45,15 +45,21 @@ Like other CC-licensed material, this document is published in hopes that others
 
 A document of course can't be aware, or self-aware, but "faking it" invites readers to critique the author's techniques. Inspection is encouraged when it pretends to be introspection. A delightful exemplar, albeit in a different medium, is the (physical) architecture of the Centre Pompidou in Paris, because its (mechanical) workings are on conspicuous display.
 
+*** ... which helps when modernizing the structure
+
+Moreover, if the current structure and its reasons are conspicuous then modernizing it will be easier, when that moment comes around. E.g., why is there a dialogue? Why are the diagrams done in such-and-such a way? It's easier to abandon an outdated structural component if the reason for it was stated.
+
 *** Encouraging a leisurely approach throughout
 
-This manual is about non-commercial publishing, so here time is not money. "Focus" strikes me as the wrong metaphor for this kind of writing. I hope that everything is clear, in the end, but I don't mind if clarity is slow in coming. A very different thing is using more words than necessary: I've tried to prune my wordiness aggressively while indulging in meandering discussions.
+This manual is about non-commercial publishing, so here time is not money. "Focus" strikes me as the wrong metaphor for this kind of writing, because exploration shouldn't be curtailed. I hope that everything is clear, in the end, but I don't mind if clarity is slow in coming. All the same I love to re-read a sentence and replace four words with three. So, I've tried to prune my wordiness aggressively while indulging in meandering discussions.
 
 *** Entertainment at the right loudness
 
-*** An updatable structure
+I never try to be, or not to be, funny. The humor is weak in me but if it presses I let it out. One of the great things about a non-commercial work is that its tone can escape that business stench.
 
 *** A trackable record of changes
+
+Finally, publishers need a version control system. For publishers of text, Git is the obvious choice, by far. This doesn't restrict structural choices, but your choice of upstream Git host does make certain formatting choices attractive. TBD
 
 ** So what's the current structure?
 
