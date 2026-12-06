@@ -37,7 +37,7 @@ Not being pressed for time is perhaps most helpful of all.
 
 Finally, commercial publishing and making money are beyond the scope of this handbook.
 
-** Given that intended audience, what values determine the handbook's structure?
+** Given that intended audience, what values determine this handbook's structure?
 
 *** "Self-awareness" and in(tro)spection of structure throughout
 
@@ -57,9 +57,29 @@ This manual is about non-commercial publishing, so here time is not money. "Focu
 
 I never try to be, or not to be, funny. The humor is weak in me but if it presses I let it out. One of the great things about a non-commercial work is that its tone can escape that business stench.
 
-*** A trackable record of changes
+*** Revisions should be easy to browse and control
 
-Finally, publishers need a version control system. For publishers of text, Git is the obvious choice, by far. This doesn't restrict structural choices, but your choice of upstream Git host does make certain formatting choices attractive. TBD
+Finally, publishers need a version control system. For publishers of text, Git is the obvious choice, by far. Git, like other version control systems, makes it extremely easy to safely backup your content, to see the history of changes, to undo long-ago changes --- TBD --- each change that you made to your document, when you "committed" that change, and exactly what was changed on each line. revert changes 
+
+
+
+
+The way you configure Git can, later, make certain structural patterns more attractive.
+
+Two Git configuration choices are worth mentioning.
+
+
+re are two ways that your personalized Git configuring  can guide you in structuring your document, if you like that.
+
+**** If you want the history of changes to be publicly viewable
+
+You can always  remote Git repository can This preference will almost certainly force you to use 
+
+The easiest way to do this is to both (1) opt to keep your remote repository on a commercial Git host like GitHub or GitLab, and (2) set that remote repository to be public. (There is no charge for this.) A much more arduous way is to maintain and serve your own instance of Forgejo or Gitea, and then keep your public remote repository there; but I think this is worth doing only if you already self-host some other online services and aspire to host lots of repositories for a community of writers who want to avoid big companies like GitLab and GitHub. (As of this writing, GitLab has a market capitalization of about 9 billion USD; GitHub's owner Microsoft has a market capitalization about 370 times bigger.) The remaining alternatives, I suppose, would be either to annotate your document with timestamps or else to maintain an auxiliary history-of-changes file alongside your document. I say "I suppose" because I'm unaware of anyone who went to such lengths.
+
+**** If you want a quick way to self-publish with little choice of format, style or domain
+
+This doesn't restrict structural choices, but your choice of upstream Git host does make certain formatting choices attractive. For example, if you happen to be using a no-cost account on a commercial Git host like GitHub or GitLab, then pushing an .md or .org document to a public repository causes a rendered version to be browsable by anyone on the web. Here, "rendered" means that each heading (what Org-mode calls a headline) is sized according to its level, that each blockquote is indented with a vertical border to its left, etc. Therefore, self-publishers who choose such a host may lean toward the kind of standard formatting that produces the desired visual effect. By contrast, this is of no concern if you stick to a private repository, or do without an online Git host
 
 ** So what's the current structure?
 
