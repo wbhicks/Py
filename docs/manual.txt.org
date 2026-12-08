@@ -37,7 +37,7 @@ Not being pressed for time is perhaps most helpful of all.
 
 Finally, commercial publishing and making money are beyond the scope of this handbook.
 
-** Given that intended audience, what values determine this handbook's structure?
+** Given that intended audience, what principles determine this handbook's structure?
 
 *** "Self-awareness" and in(tro)spection of structure throughout
 
@@ -59,19 +59,17 @@ I never try to be, or not to be, funny. The humor is weak in me but if it presse
 
 *** Revisions should be easy to browse and control
 
-Finally, publishers need a version control system. For publishers of text, Git is the obvious choice, by far. Git, like other version control systems, makes it extremely easy to safely backup your content, to see the history of changes, to undo long-ago changes --- TBD --- each change that you made to your document, when you "committed" that change, and exactly what was changed on each line. revert changes 
+Finally, publishers need a version control system. For publishers of text, Git is the obvious choice, by far. Git, like other version control systems, is a reliable (and even easy, after you've studied it) way to backup your content, to see the precise history of changes, and to undo long-ago changes. If, optionally, you configure Git as follows, then it will influence your choice of document structure:
 
+(1) Keep your remote repository on a commercial Git host like GitHub or GitLab, and
 
+(2) set that remote repository to be public.
 
+Doing that will make the document's change history publicly viewable, and -- as a parallel, larger consequence -- will let you self-publish with no further steps. Is either of these a good thing? We'll ask how they fit into a system of principles so that you can decide whether they suit your case. Then, from there, we can ask how each consequence influences the document's structure. Finally, those who opt to forego all this can pursue alternative Git configurations, which are broken down at the end of this section.
 
-The way you configure Git can, later, make certain structural patterns more attractive.
+**** TBD
 
-Two Git configuration choices are worth mentioning.
-
-
-re are two ways that your personalized Git configuring  can guide you in structuring your document, if you like that.
-
-**** If you want the history of changes to be publicly viewable
+Or: Do you want the history of changes to be publicly viewable
 
 You can always  remote Git repository can This preference will almost certainly force you to use 
 
