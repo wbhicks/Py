@@ -65,19 +65,25 @@ Finally, publishers need a version control system. For publishers of text, Git i
 
 (2) set that remote repository to be public.
 
-Doing that will make the document's change history publicly viewable, and -- as a parallel, larger consequence -- will let you self-publish with no further steps. Is either of these a good thing? We'll ask how they fit into a system of principles so that you can decide whether they suit your case. Then, from there, we can ask how each consequence influences the document's structure. Finally, those who opt to forego all this can pursue alternative Git configurations, which are broken down at the end of this section.
+Doing that will make the document's change history publicly viewable, and -- as a parallel, larger consequence -- will let you self-publish with no further steps. Is either of these a good thing? We'll ask how they fit into a system of principles to help you decide whether they suit your case. Then, from there, we can ask how each consequence influences the document's structure. Finally, those who opt to forego all this can pursue alternative Git configurations, which are broken down at the end of this section.
 
 **** TBD
 
-Or: Do you want the history of changes to be publicly viewable
+Declining to publish your history of changes doesn't diminish the creative commons. True, journalists typically draw attention to their corrections at the end of an article, but the vast majority of changes you'll be making won't rise to the level of a correction: they'll be changes in phrasing, the reordering of sentences, etc.. A better comparison is with fiction: readers don't want to browse through the drafts, they just want to read the finished work.
 
-You can always  remote Git repository can This preference will almost certainly force you to use 
+Why, then, consider making the history of changes public? One reason is if you plan to solicit public feedback or third-party contributions, so they can be more easily tracked. Another reason is because it helps you to prove that you wrote something at a particular time. And, if you're like most writers, the history of changes will be very large compared to the final (or let's say current) work, which serves as evidence that you wrote it yourself.
+
+For writers who want to publish a fine-grained history of their changes, I'm unaware of any practical alternative to using a version control system. Even if you manually annotate your document with timestamps, you'll never legibly convey the many-to-many relation that is possible across revisions (unless you never let a revision hold changes to more than a single contiguous block of text. That would reduce the many-to-many to a one-to-many relation, but at the cost of making the changeset unmanageably big.)
+
+TBD
 
 The easiest way to do this is to both (1) opt to keep your remote repository on a commercial Git host like GitHub or GitLab, and (2) set that remote repository to be public. (There is no charge for this.) A much more arduous way is to maintain and serve your own instance of Forgejo or Gitea, and then keep your public remote repository there; but I think this is worth doing only if you already self-host some other online services and aspire to host lots of repositories for a community of writers who want to avoid big companies like GitLab and GitHub. (As of this writing, GitLab has a market capitalization of about 9 billion USD; GitHub's owner Microsoft has a market capitalization about 370 times bigger.) The remaining alternatives, I suppose, would be either to annotate your document with timestamps or else to maintain an auxiliary history-of-changes file alongside your document. I say "I suppose" because I'm unaware of anyone who went to such lengths.
 
 **** If you want a quick way to self-publish with little choice of format, style or domain
 
 This doesn't restrict structural choices, but your choice of upstream Git host does make certain formatting choices attractive. For example, if you happen to be using a no-cost account on a commercial Git host like GitHub or GitLab, then pushing an .md or .org document to a public repository causes a rendered version to be browsable by anyone on the web. Here, "rendered" means that each heading (what Org-mode calls a headline) is sized according to its level, that each blockquote is indented with a vertical border to its left, etc. Therefore, self-publishers who choose such a host may lean toward the kind of standard formatting that produces the desired visual effect. By contrast, this is of no concern if you stick to a private repository, or do without an online Git host
+
+**** The proposed Git configuration
 
 ** So what's the current structure?
 
