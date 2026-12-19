@@ -37,6 +37,8 @@ Not being pressed for time is perhaps most helpful of all.
 
 Finally, commercial publishing and making money are beyond the scope of this handbook.
 
+(What about fiction? Would any fiction writers stumble across this?)
+
 ** Given that intended audience, what principles determine this handbook's structure?
 
 *** "Self-awareness" and in(tro)spection of structure throughout
@@ -51,7 +53,9 @@ Moreover, if the current structure and its reasons are conspicuous then moderniz
 
 *** Encouraging a leisurely approach throughout
 
-This manual is about non-commercial publishing, so here time is not money. "Focus" strikes me as the wrong metaphor for this kind of writing, because exploration shouldn't be curtailed. I hope that everything is clear, in the end, but I don't mind if clarity is slow in coming. All the same I love to re-read a sentence and replace four words with three. So, I've tried to prune my wordiness aggressively while indulging in meandering discussions.
+This manual is about non-commercial publishing, so here time is not money. "Focus" strikes me as the wrong metaphor for this kind of writing, because exploration shouldn't be curtailed. I hope that everything is clear, in the end, but I don't mind if clarity is slow in coming.
+
+Except ... all the same I love to re-read a sentence and replace four words with three. So, I've tried to prune my wordiness aggressively while still indulging in meandering discussions.
 
 *** Entertainment at the right loudness
 
@@ -81,7 +85,7 @@ You'll probably want to keep some indicators, no matter what; e.g. when a correc
 
 With the Git configuration being considered here, you will be self-publishing with no further steps every time you backup your work. The catch is that the publicly readable webpage displaying your document will use a uniform, few-frills format.
 
-How does this work? Consider one part of a typical -- by no means predominant -- publishing flow: you create (or lengthen, or trim) your article (or book, or post), and then you generate a stylish-looking, "professional" version of it to upload to your website. In the former stage, you're editing a file on your computer that has a file format like .txt, .md, or .org. In the latter stage, you're executing a program that takes such a file as input and generates an .html or .pdf file as output.
+How does this work? Consider one part of a typical -- by no means predominant -- publishing flow: you create (or lengthen, or trim) your article (or book, or post), and then you generate a stylish-looking, "professional" version of it to upload to your website. In the former stage, you're editing a file in a writer-friendly format like .txt, .md, or .org. In the latter stage, you're executing a program that takes such a file as input and generates a reader-friendly .html or .pdf file as output.
 
 The first file is opened in a text editor application, and its format is easy to grasp but not intended to please the eye. All text is the same size and color, a bullet point is just the hyphen character or the asterisk character, etc.. The uniform look of the text (typeface, font size, color) isn't specified anywhere in the document, but determined by the application that opened it. Human readers and human editors see it the same. In short, the file isn't rendered.
 
@@ -95,7 +99,7 @@ TBD
 
 This doesn't restrict structural choices, but your choice of upstream Git host does make certain formatting choices attractive. For example, if you happen to be using a no-cost account on a commercial Git host like GitHub or GitLab, then pushing an .md or .org document to a public repository causes a rendered version to be browsable by anyone on the web. Here, "rendered" means that each heading (what Org-mode calls a headline) is sized according to its level, that each blockquote is indented with a vertical border to its left, etc. Therefore, self-publishers who choose such a host may lean toward the kind of standard formatting that produces the desired visual effect. By contrast, this is of no concern if you stick to a private repository, or do without an online Git host
 
-**** The proposed Git configuration
+**** The proposed Git configuration (is this section needed?)
 
 **** An (the only?) alternative Git configuration
 
