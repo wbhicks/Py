@@ -67,7 +67,33 @@ Finally, publishers need a version control system. For publishers of text, Git i
 
 Optionally, you might configure Git as follows: keep your remote repository on a commercial Git host like GitHub or GitLab, and set that remote repository to be public. If you do, then you'll get two arguable benefits for no extra work: (1) it will make the document's change history publicly viewable, and (2) it will let you self-publish with no further steps.
 
-Is either of these a good thing? We'll ask how they fit into a system of principles to help you decide whether they suit your case. Then we'll see how each influences the document's structure. Finally, those who opt to forego all this can pursue alternative Git configurations, which are broken down at the end of this section.
+That's what I've done, because (for this handbook at least) I like both of those consequences. For help deciding if they suit your case, and to see how they influence a document's structure, see Section TBD-TBD-TBD-TBD-TBD-TBD-TBD-TBD.
+
+** So what's the current structure?
+
+*** Partition into equal-length lessons
+
+*** Loose rotation among four writing techniques
+
+**** Character dialogues
+
+**** A tree of checkpoints
+
+**** Textbook-style explanations
+
+**** Captioned diagrams
+
+*** Pure text, but leveraging Unicode
+
+*** Targeting multiple renderings
+
+(It's part and parcel of this handbook's topic, after all.)
+
+INSERT HERE
+
+*** TBD
+
+We'll ask how they fit into a system of principles to help you decide whether they suit your case. Then we'll see how each influences the document's structure. Finally, those who opt to forego all this can pursue alternative Git configurations, which are broken down at the end of this section.
 
 **** Does a public history of changes suit your project?
 
@@ -106,7 +132,6 @@ This doesn't restrict structural choices, but your choice of upstream Git host d
 A much more arduous way is to maintain and serve your own instance of Forgejo or Gitea, and then keep your public remote repository there; but I think this is worth doing only if you already self-host some other online services and aspire to host lots of repositories for a community of writers who want to avoid big companies like GitLab and GitHub. (As of this writing, GitLab has a market capitalization of about 9 billion USD; GitHub's owner Microsoft has a market capitalization about 370 times bigger.) The remaining alternatives, I suppose, would be either to annotate your document with timestamps or else to maintain an auxiliary history-of-changes file alongside your document. I say "I suppose" because I'm unaware of anyone who went to such lengths.
 
 
-** So what's the current structure?
 
 ** How to trace changes in the text
 
